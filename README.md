@@ -14,8 +14,8 @@
 ## Run
 
 ```bash
-git clone https://github.com/ishitarawatt/Text-Analyzer-.git
-cd Text-Analyzer-
+git clone https://github.com/ishitarawatt/text-analyzer.git
+cd text-analyzer
 python "text analyzer.py"
 ```
 
